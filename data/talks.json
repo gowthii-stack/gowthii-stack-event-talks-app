@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Quantum Computing 101: From Qubits to Algorithms",
+    "speakers": ["Dr. Alice Smith", "John Doe"],
+    "categories": ["Quantum", "Computing", "Future Tech"],
+    "description": "An introduction to the fundamental principles of quantum computing and how it differs from classical computing. We will explore qubits, superposition, and entanglement.",
+    "duration": "1 hour",
+    "time": "10:00 AM - 11:00 AM"
+  },
+  {
+    "id": 2,
+    "title": "Building Scalable Microservices with Node.js",
+    "speakers": ["Sarah Connor"],
+    "categories": ["Backend", "Node.js", "Architecture"],
+    "description": "Learn how to design and build highly scalable microservices using Node.js. We'll cover message queues, containerization, and service discovery.",
+    "duration": "1 hour",
+    "time": "11:10 AM - 12:10 PM"
+  },
+  {
+    "id": 3,
+    "title": "Modern Frontend Development with React and TypeScript",
+    "speakers": ["Mike Ross", "Harvey Specter"],
+    "categories": ["Frontend", "React", "TypeScript"],
+    "description": "Best practices for building robust frontend applications with React and TypeScript. We'll discuss component patterns, state management, and type safety.",
+    "duration": "1 hour",
+    "time": "12:20 PM - 01:20 PM"
+  },
+  {
+    "id": 4,
+    "title": "The Evolution of Artificial Intelligence in 2026",
+    "speakers": ["Elon Musk (Hologram)"],
+    "categories": ["AI", "Machine Learning", "Innovation"],
+    "description": "A look at the latest breakthroughs in AI, including generative models and the path to AGI. We'll discuss the societal impacts and ethical considerations.",
+    "duration": "1 hour",
+    "time": "02:20 PM - 03:20 PM"
+  },
+  {
+    "id": 5,
+    "title": "Cybersecurity in a Cloud-Native World",
+    "speakers": ["Edward Snowden", "Jane Doe"],
+    "categories": ["Security", "Cloud", "Privacy"],
+    "description": "Securing cloud-native applications in an era of constant threats. We'll cover zero-trust architecture, IAM, and automated security scanning.",
+    "duration": "1 hour",
+    "time": "03:30 PM - 04:30 PM"
+  },
+  {
+    "id": 6,
+    "title": "The Future of Web Development: Web3 and Decentralization",
+    "speakers": ["Vitalik Buterin"],
+    "categories": ["Web3", "Blockchain", "Decentralization"],
+    "description": "Exploring the potential of Web3 and how decentralized technologies are reshaping the internet. We'll discuss dApps, smart contracts, and decentralized identity.",
+    "duration": "1 hour",
+    "time": "04:40 PM - 05:40 PM"
+  }
+]
